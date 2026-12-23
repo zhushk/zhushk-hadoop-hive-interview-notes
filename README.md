@@ -1,9 +1,5 @@
 # Hadoop 面试八股笔记（基于 Hadoop 3.3.4 资料 + Hive 3.1.3 资料整理）
 
-> 资料范围说明：本路径实际资料为 Hadoop HDFS、MapReduce、YARN、Hive 的分布式大数据技术内容，与 Linux 面试主题明显不符，下文按大数据面试考点整理。
-> 内容边界：仅提炼本路径内可核实信息，不扩展到外部资料。
-> 配图说明：配图以相对路径内嵌，需将 images 目录与本文放在同一层级。
-
 ## 目录
 
 - 一、大数据概述与 Hadoop 简介
@@ -351,20 +347,3 @@
 | Hive 默认分隔符 | \001（ASCII 特殊字符），可通过 ROW FORMAT DELIMITED FIELDS TERMINATED BY 自定义 |
 | 大数据 5V 特征 | Volume 体量、Velocity 速度、Variety 种类、Value 价值、Veracity 质量 |
 | Hadoop 发行版 | Apache 开源社区版（官方）、CDH（Cloudera 最常用）、HDP（Hortonworks）、星环（国产） |
-
-## 七、配图清单
-
-> 配图统一所在路径：`D:\BaiduNetdiskDownload\a_学习资料\hadoop_面试笔记配图\`
-
-| 图片文件名 | 插入位置 | 说明 |
-|---|---|---|
-| 01-hadoop-components.png | 一、Hadoop 概述 | HDFS、MapReduce、YARN 三大组件关系 |
-| 02-hdfs-roles.png | 二、架构角色 | NameNode、DataNode、SecondaryNameNode 主从架构 |
-| 03-fsimage-content.png | 二、NameNode 元数据管理 | fsimage 记录的文件系统元数据（文件/block/副本/权限） |
-| 04-namenode-meta-files.png | 二、NameNode 元数据管理 | NameNode 基于 edits 和 fsimage 管理元数据 |
-| 05-hdfs-write-flow.png | 二、数据读写流程 | 客户端→NameNode→DataNode Pipeline 写入 |
-| 06-hdfs-read-flow.png | 二、数据读写流程 | 客户端→NameNode→DataNode 读取 |
-| 07-fsck-check-replicas.png | 二、Block 块与副本 | hdfs fsck 检查文件副本数与块位置 |
-| 09-hive-architecture.png | 四、Hive 架构 | Metastore、Driver、用户接口 |
-| 10-partition-example.png | 五、分区表 | 按月份分区的文件夹结构 |
-| 11-multi-partition-example.png | 五、分区表 | 年→月→日三级分区层级关系 |
